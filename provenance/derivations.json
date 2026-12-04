@@ -1,0 +1,132 @@
+{
+  "method": "pyhwp 0.1b15 to ODT, then LibreOffice to PDF",
+  "documents": [
+    {
+      "source": "lectures/source/01-yuv.hwp",
+      "pdf": "lectures/pdf/01-yuv.pdf",
+      "text_characters": 688,
+      "bytes": 110842,
+      "pages": 1,
+      "source_sha256": "78fbe15f9e1c39741726467109f1cce0822c8be038ccdd69dee72d349883eb07",
+      "pdf_sha256": "cdfbcc673e9776515734e1028afc956b8afddfbf177ac333cd75db0f44d7a8fa"
+    },
+    {
+      "source": "lectures/source/02-camera-timing.hwp",
+      "pdf": "lectures/pdf/02-camera-timing.pdf",
+      "text_characters": 370,
+      "bytes": 115478,
+      "pages": 1,
+      "source_sha256": "c9d60ebbb073bfedd209608aa887e8ed61e84a251384b61de87cbbb30959b574",
+      "pdf_sha256": "07ca1167c23ca5b4825e4c91a5449551b969905f40386c99b584082d1bbd0a4f"
+    },
+    {
+      "source": "lectures/source/03-filtering-opencv.hwp",
+      "pdf": "lectures/pdf/03-filtering-opencv.pdf",
+      "text_characters": 1788,
+      "bytes": 216309,
+      "pages": 2,
+      "source_sha256": "47172005e96ae609d7e8894cf4c393fe9e2c01bab86832ecbd00d173b7b0ffaf",
+      "pdf_sha256": "1d4da87234e35d5779a58e2fabe101835ab41d57835df125e3a501e322612d37"
+    },
+    {
+      "source": "lectures/source/04-filtering-software-simulator.hwp",
+      "pdf": "lectures/pdf/04-filtering-software-simulator.pdf",
+      "text_characters": 1494,
+      "bytes": 206556,
+      "pages": 2,
+      "source_sha256": "07d7b9bd5a7d8a4e119ee453c3ddf71fd5f13f80398ed8c628abd6eff15c7865",
+      "pdf_sha256": "7d9d265e3242e070af502f063744e2345238140b1e141b21447a245f8a8dd224"
+    },
+    {
+      "source": "lectures/source/05-average-filter-architecture-1.hwp",
+      "pdf": "lectures/pdf/05-average-filter-architecture-1.pdf",
+      "text_characters": 637,
+      "bytes": 106637,
+      "pages": 2,
+      "source_sha256": "1be7afa827cd28c0a875a9168dbee3641c6d8d40c3c7a68c391bd45ba1a94d6a",
+      "pdf_sha256": "c3067292fc9419df458402de2648d3befe8cd1b8756184756a2ecfa9a54d98e5"
+    },
+    {
+      "source": "lectures/source/06-average-filter-architecture-2.hwp",
+      "pdf": "lectures/pdf/06-average-filter-architecture-2.pdf",
+      "text_characters": 1175,
+      "bytes": 297712,
+      "pages": 3,
+      "source_sha256": "f0c77ea590c39e050ebb53d7a1598d766cf9719846d42b66ec2399aa875f9e69",
+      "pdf_sha256": "a130cf1d76989b8d2a5f76bb50cc95686f6ef4bb38516ebabc9df3c5122e6676"
+    },
+    {
+      "source": "lectures/source/07-average-filter-architecture-3.hwp",
+      "pdf": "lectures/pdf/07-average-filter-architecture-3.pdf",
+      "text_characters": 1450,
+      "bytes": 344243,
+      "pages": 3,
+      "source_sha256": "8e82b6ffda788848adbc4faadf59e439f2f01c87a7cc5f309a05f9f5aa2bafd3",
+      "pdf_sha256": "cb837904d34c01fb9fecdcaa0bf42e311cff61bf20e24cfbfa19e324053f29f0"
+    },
+    {
+      "source": "lectures/source/08-image-simulator.hwp",
+      "pdf": "lectures/pdf/08-image-simulator.pdf",
+      "text_characters": 888,
+      "bytes": 77284,
+      "pages": 1,
+      "source_sha256": "010a3c7a2719f3472cf26f05b02af559837b66fc2eb86ea6a902e88604d54b27",
+      "pdf_sha256": "039427dc894a8255a1ac1f9a1ccbe649cc8f50205460f6e28dd9781fd3dafc78"
+    },
+    {
+      "source": "lectures/source/09-address-generator-rtl.hwp",
+      "pdf": "lectures/pdf/09-address-generator-rtl.pdf",
+      "text_characters": 370,
+      "bytes": 70529,
+      "pages": 1,
+      "source_sha256": "d576ef28d1530b7543763fb6fdfcbc304b72cf5de24ee089977d9fc9ababc884",
+      "pdf_sha256": "5a6b340ac15135e3f74db2b7b1f4db2185f837abec23050d360ea667c7284fe3"
+    },
+    {
+      "source": "lectures/source/10-address-generator-simulation.hwp",
+      "pdf": "lectures/pdf/10-address-generator-simulation.pdf",
+      "text_characters": 705,
+      "bytes": 223986,
+      "pages": 2,
+      "source_sha256": "1e22fb614fa3022651f74a33b8346a33b3eaf97f1167e8f8ae5b47b598b606e5",
+      "pdf_sha256": "677d3d6d5ff680252d35a754d24c6306992f952f787820ee380c4893daa73879"
+    },
+    {
+      "source": "lectures/source/11-vertical-sum-rtl.hwp",
+      "pdf": "lectures/pdf/11-vertical-sum-rtl.pdf",
+      "text_characters": 751,
+      "bytes": 325964,
+      "pages": 3,
+      "source_sha256": "953e4e72b8518aec12c295134b8ecf4cd417b9d2658fb2548086614a1280d89e",
+      "pdf_sha256": "7fe7c1d004fe4db8b24069ad5eabc6b09170f46d8b451eaf2c1ffc9adec6f716"
+    },
+    {
+      "source": "lectures/source/12-vertical-sum-simulation.hwp",
+      "pdf": "lectures/pdf/12-vertical-sum-simulation.pdf",
+      "text_characters": 590,
+      "bytes": 196220,
+      "pages": 2,
+      "source_sha256": "215c919427781554d04155ece8d44712edfaad0268dda84167a9edb37ea639ba",
+      "pdf_sha256": "da2ab7f74140e6a3b886e7fe8f25ee9add4d506b8ad772fe6c05d751a9c7f7eb"
+    },
+    {
+      "source": "lectures/source/13-average-filter-rtl.hwp",
+      "pdf": "lectures/pdf/13-average-filter-rtl.pdf",
+      "text_characters": 229,
+      "bytes": 143913,
+      "pages": 1,
+      "source_sha256": "27e9ebf1d70bccc8f17c71594c821f1841649dfdbb7fe4421348f4791f49d915",
+      "pdf_sha256": "403a0e98c1cc908245682f9e8746dc514724782c189c6c75326687e8087d9857"
+    },
+    {
+      "source": "lectures/source/14-average-filter-simulation.hwp",
+      "pdf": "lectures/pdf/14-average-filter-simulation.pdf",
+      "text_characters": 550,
+      "bytes": 229505,
+      "pages": 2,
+      "source_sha256": "219de0e9345f92a234c1a3a209ad340b60e2d0d050fa9023a992f1e2327604f4",
+      "pdf_sha256": "d65517c79a9e368f219a4bce82009fd2269fff95f670d4acbb5cd6b30e9893fc"
+    }
+  ],
+  "libreoffice_version": "LibreOffice 26.2.6.3 620(Build:3)"
+}

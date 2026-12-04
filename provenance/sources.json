@@ -1,0 +1,264 @@
+{
+  "copy_policy": "Selected instructor materials preserved byte for byte. Student submissions and generated vendor products are excluded.",
+  "files": [
+    {
+      "path": "lectures/source/01-yuv.hwp",
+      "source": "강의자료/신규/1) YUV.hwp",
+      "bytes": 351232,
+      "sha256": "78fbe15f9e1c39741726467109f1cce0822c8be038ccdd69dee72d349883eb07",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/02-camera-timing.hwp",
+      "source": "강의자료/신규/2) Camera.hwp",
+      "bytes": 178688,
+      "sha256": "c9d60ebbb073bfedd209608aa887e8ed61e84a251384b61de87cbbb30959b574",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/03-filtering-opencv.hwp",
+      "source": "강의자료/신규/3) Filtering(OpenCV).hwp",
+      "bytes": 776192,
+      "sha256": "47172005e96ae609d7e8894cf4c393fe9e2c01bab86832ecbd00d173b7b0ffaf",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/04-filtering-software-simulator.hwp",
+      "source": "강의자료/신규/4) Filtering(SW simulator).hwp",
+      "bytes": 770560,
+      "sha256": "07d7b9bd5a7d8a4e119ee453c3ddf71fd5f13f80398ed8c628abd6eff15c7865",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/05-average-filter-architecture-1.hwp",
+      "source": "강의자료/신규/5) Average filter(HW structure 1).hwp",
+      "bytes": 136192,
+      "sha256": "1be7afa827cd28c0a875a9168dbee3641c6d8d40c3c7a68c391bd45ba1a94d6a",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/06-average-filter-architecture-2.hwp",
+      "source": "강의자료/신규/6) Average filter(HW structure 2).hwp",
+      "bytes": 422912,
+      "sha256": "f0c77ea590c39e050ebb53d7a1598d766cf9719846d42b66ec2399aa875f9e69",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/07-average-filter-architecture-3.hwp",
+      "source": "강의자료/신규/7) Average filter(HW structure 3).hwp",
+      "bytes": 596480,
+      "sha256": "8e82b6ffda788848adbc4faadf59e439f2f01c87a7cc5f309a05f9f5aa2bafd3",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/08-image-simulator.hwp",
+      "source": "강의자료/신규/8) Image simulator.hwp",
+      "bytes": 47104,
+      "sha256": "010a3c7a2719f3472cf26f05b02af559837b66fc2eb86ea6a902e88604d54b27",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/09-address-generator-rtl.hwp",
+      "source": "강의자료/신규/9) Address generator(HDL).hwp",
+      "bytes": 75776,
+      "sha256": "d576ef28d1530b7543763fb6fdfcbc304b72cf5de24ee089977d9fc9ababc884",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/10-address-generator-simulation.hwp",
+      "source": "강의자료/신규/10) Address generator(simulation).hwp",
+      "bytes": 434176,
+      "sha256": "1e22fb614fa3022651f74a33b8346a33b3eaf97f1167e8f8ae5b47b598b606e5",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/11-vertical-sum-rtl.hwp",
+      "source": "강의자료/신규/11) Vsum(HDL).hwp",
+      "bytes": 544768,
+      "sha256": "953e4e72b8518aec12c295134b8ecf4cd417b9d2658fb2548086614a1280d89e",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/12-vertical-sum-simulation.hwp",
+      "source": "강의자료/신규/12) Vsum(simulation).hwp",
+      "bytes": 301056,
+      "sha256": "215c919427781554d04155ece8d44712edfaad0268dda84167a9edb37ea639ba",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/13-average-filter-rtl.hwp",
+      "source": "강의자료/신규/13) Average filter(HDL).hwp",
+      "bytes": 231424,
+      "sha256": "27e9ebf1d70bccc8f17c71594c821f1841649dfdbb7fe4421348f4791f49d915",
+      "kind": "lecture"
+    },
+    {
+      "path": "lectures/source/14-average-filter-simulation.hwp",
+      "source": "강의자료/신규/14) Average filter(simulation).hwp",
+      "bytes": 512512,
+      "sha256": "219de0e9345f92a234c1a3a209ad340b60e2d0d050fa9023a992f1e2327604f4",
+      "kind": "lecture"
+    },
+    {
+      "path": "labs/average-filter/sim/tb_top.v",
+      "source": "average filter/HDL/tb_top.v",
+      "bytes": 3384,
+      "sha256": "e2bdd36bc02316ae312671b34a289a8ab9724e99f1a6fefe57aff923ee38ba2c",
+      "kind": "testbench"
+    },
+    {
+      "path": "labs/average-filter/rtl/top.v",
+      "source": "average filter/HDL/top.v",
+      "bytes": 5587,
+      "sha256": "55546c7d485ba7ea12f5ac33db2bcb80425c8ccaa7ad4d53a6ea82e86602aaff",
+      "kind": "rtl"
+    },
+    {
+      "path": "labs/median-filter/rtl/BRAM.v",
+      "source": "median filter/HDL/BRAM.v",
+      "bytes": 1263,
+      "sha256": "b052b025ddd2c7781af2a13d6a4dcd471962ca934006fff7e358a3f075bd2ad3",
+      "kind": "rtl"
+    },
+    {
+      "path": "labs/median-filter/rtl/sorter.v",
+      "source": "median filter/HDL/sorter.v",
+      "bytes": 437,
+      "sha256": "9e1c1eb58a20ab39bfe9dcf6c75ec585d62d77ffa7a8a17937ba5cbe424879b3",
+      "kind": "rtl"
+    },
+    {
+      "path": "labs/median-filter/rtl/sorting_network.v",
+      "source": "median filter/HDL/sorting_network.v",
+      "bytes": 5876,
+      "sha256": "6228ce0d2a42993d352d6a09e2e27e38122bb85e4f4500075b0e1fec3ac5313d",
+      "kind": "rtl"
+    },
+    {
+      "path": "labs/median-filter/sim/tb_top.v",
+      "source": "median filter/HDL/tb_top.v",
+      "bytes": 3319,
+      "sha256": "9c0067e88b9900ce1318e7207d03411a02c636c1d06a5709ae9ad116c34c2223",
+      "kind": "testbench"
+    },
+    {
+      "path": "labs/median-filter/rtl/top.v",
+      "source": "median filter/HDL/top.v",
+      "bytes": 8927,
+      "sha256": "e25d1e9fbd88a49bf15e9a66e80f39065c0c32b84c394ad06cf0822cdeefb547",
+      "kind": "rtl"
+    },
+    {
+      "path": "labs/image-simulator/starter/tb_filter_example.v",
+      "source": "강의자료/신규/8) tb_filter_example.v",
+      "bytes": 3865,
+      "sha256": "e592a2fec16afc499da3d82e432c1d7e33d027cbf4b09cc7d44bfed93f279a31",
+      "kind": "exercise"
+    },
+    {
+      "path": "labs/image-simulator/answer/tb_top.v",
+      "source": "강의자료/신규/8) tb_top(answer).v",
+      "bytes": 3375,
+      "sha256": "87700e08a220aae6676d5f77e7e0f813a365496010b26b0dac6637201b24b044",
+      "kind": "testbench"
+    },
+    {
+      "path": "assets/diagrams/average-filter.png",
+      "source": "average filter/average_filter_architecture.png",
+      "bytes": 679417,
+      "sha256": "327568f82369c3aa46305096349c211cee7b08a89814ff024783955d538fbd94",
+      "kind": "diagram"
+    },
+    {
+      "path": "assets/diagrams/median-filter.png",
+      "source": "median filter/MF_Architecture.png",
+      "bytes": 753185,
+      "sha256": "1e276b85ce1c298cd4dbba27150fe4a040ebc5b4c0318b7a1753814b7b3f268c",
+      "kind": "diagram"
+    },
+    {
+      "path": "assets/diagrams/sorting-network.png",
+      "source": "median filter/Merge_Sort_Network.png",
+      "bytes": 86897,
+      "sha256": "30c5561d07ec515a98562bc0e74bd591bac4a797d0e648ff41bdb7a620962a17",
+      "kind": "diagram"
+    },
+    {
+      "path": "assets/diagrams/median-filter-circuit.png",
+      "source": "median filter/circuit-MF.png",
+      "bytes": 506668,
+      "sha256": "f7ab19e829cdf5d49807de7b54b0e617698382454d600463fefebca2efdf02ff",
+      "kind": "diagram"
+    },
+    {
+      "path": "assets/diagrams/average-filter-course.jpg",
+      "source": "강의자료/신규/avgfil_hw_arch.jpg",
+      "bytes": 220800,
+      "sha256": "b944461d0674e90fe6cd0fbb89e7179101f85a7f78c9868c4de77c27677d46ae",
+      "kind": "diagram"
+    },
+    {
+      "path": "lectures/reference/clock-timing.pdf",
+      "source": "강의자료/신규/clk.pdf",
+      "bytes": 57541,
+      "sha256": "bcd39c8982a511b8cdb19ceee6e67e4e5510d9459d2574bf4ad9a4128394e7c3",
+      "kind": "reference"
+    },
+    {
+      "path": "data/lenna.png",
+      "source": "average filter/lenna.png",
+      "bytes": 473831,
+      "sha256": "7e497501a28bcf9a353ccadf6eb9216bf098ac32888fb542fb9bfe71d486761f",
+      "kind": "image"
+    },
+    {
+      "path": "data/lenna-course.png",
+      "source": "강의자료/신규/3) lenna.png",
+      "bytes": 151054,
+      "sha256": "59bbed63fa59e6e3dc497a04411cf28d7c90571c137741bf438ffb7fbd9c94eb",
+      "kind": "image"
+    },
+    {
+      "path": "data/lenna.hex",
+      "source": "average filter/lenna.txt",
+      "bytes": 1049600,
+      "sha256": "e6a0291b25ef12c927e1e37f041a7480c2cce15309996d2e0ec8b9da26a2cc0d",
+      "kind": "vector"
+    },
+    {
+      "path": "data/noise.png",
+      "source": "median filter/noise.png",
+      "bytes": 201978,
+      "sha256": "fab0ae49f6197a213b7b05e65367abc65a938b33f87be2da9e085868ad2f0e1e",
+      "kind": "image"
+    },
+    {
+      "path": "data/noise.hex",
+      "source": "median filter/noise.txt",
+      "bytes": 762018,
+      "sha256": "98de68d3aedafde976bcf813487de902677885f1134731c26e0c879b8b249b8e",
+      "kind": "vector"
+    },
+    {
+      "path": "labs/average-filter/ip/BRAM1RW512x8.xci",
+      "source": "average filter/avg_fil/avg_fil.srcs/sources_1/ip/BRAM1RW512x8/BRAM1RW512x8.xci",
+      "bytes": 45657,
+      "sha256": "7491f37af4531b2ff20b9ec09c02e806b3a3f6b16622c7be4b1dcff5711e639d",
+      "kind": "ip-configuration"
+    },
+    {
+      "path": "labs/median-filter/ip/BRAM1RW512x8.xci",
+      "source": "median filter/MF/MF.srcs/sources_1/ip/BRAM1RW512x8/BRAM1RW512x8.xci",
+      "bytes": 45652,
+      "sha256": "945d1088d0df6f5ed47b0c9dbb8bc7fb235043a088ee6636f8ef35327afecb35",
+      "kind": "ip-configuration"
+    }
+  ],
+  "identical_backup_aliases": [
+    {
+      "source": "강의자료/신규/8) lenna.txt",
+      "same_as": "data/lenna.hex",
+      "sha256": "e6a0291b25ef12c927e1e37f041a7480c2cce15309996d2e0ec8b9da26a2cc0d"
+    }
+  ]
+}

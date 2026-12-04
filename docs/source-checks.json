@@ -1,0 +1,93 @@
+{
+  "scope": "Input and source-structure checks. No functional simulation, synthesis, or FPGA run.",
+  "vectors": [
+    {
+      "path": "data/lenna.hex",
+      "samples": 262144,
+      "min": 24,
+      "max": 255,
+      "status": "passed"
+    },
+    {
+      "path": "data/noise.hex",
+      "samples": 262144,
+      "min": 0,
+      "max": 255,
+      "status": "passed"
+    }
+  ],
+  "ip": [
+    {
+      "path": "labs/average-filter/ip/BRAM1RW512x8.xci",
+      "settings": {
+        "PARAM_VALUE.Memory_Type": "Single_Port_RAM",
+        "PARAM_VALUE.Write_Width_A": "8",
+        "PARAM_VALUE.Write_Depth_A": "512",
+        "PARAM_VALUE.Operating_Mode_A": "WRITE_FIRST",
+        "PARAM_VALUE.Enable_A": "Always_Enabled",
+        "PARAM_VALUE.Register_PortA_Output_of_Memory_Primitives": "true",
+        "MODELPARAM_VALUE.C_READ_LATENCY_A": "1",
+        "MODELPARAM_VALUE.C_HAS_MEM_OUTPUT_REGS_A": "1"
+      }
+    },
+    {
+      "path": "labs/median-filter/ip/BRAM1RW512x8.xci",
+      "settings": {
+        "PARAM_VALUE.Memory_Type": "Single_Port_RAM",
+        "PARAM_VALUE.Write_Width_A": "8",
+        "PARAM_VALUE.Write_Depth_A": "512",
+        "PARAM_VALUE.Operating_Mode_A": "WRITE_FIRST",
+        "PARAM_VALUE.Enable_A": "Always_Enabled",
+        "PARAM_VALUE.Register_PortA_Output_of_Memory_Primitives": "true",
+        "MODELPARAM_VALUE.C_READ_LATENCY_A": "1",
+        "MODELPARAM_VALUE.C_HAS_MEM_OUTPUT_REGS_A": "1"
+      }
+    }
+  ],
+  "rtl": [
+    {
+      "name": "average-filter",
+      "top": "tb_top",
+      "files": [
+        "labs/average-filter/rtl/top.v",
+        "labs/average-filter/sim/tb_top.v"
+      ],
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "name": "median-filter",
+      "top": "tb_top",
+      "files": [
+        "labs/median-filter/rtl/BRAM.v",
+        "labs/median-filter/rtl/sorter.v",
+        "labs/median-filter/rtl/sorting_network.v",
+        "labs/median-filter/rtl/top.v",
+        "labs/median-filter/sim/tb_top.v"
+      ],
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "name": "image-simulator-answer",
+      "top": "tb_top",
+      "files": [
+        "labs/average-filter/rtl/top.v",
+        "labs/image-simulator/answer/tb_top.v"
+      ],
+      "status": "passed",
+      "diagnostics": ""
+    },
+    {
+      "name": "image-simulator-starter",
+      "top": "tb_top",
+      "files": [
+        "labs/image-simulator/starter/tb_filter_example.v"
+      ],
+      "status": "passed",
+      "diagnostics": ""
+    }
+  ],
+  "iverilog_version": "Icarus Verilog version 12.0 (stable) ()",
+  "rtl_method": "Icarus Verilog -g2012 -i -t null. Missing modules are allowed, including the vendor BRAM and the starter exercise's design."
+}
